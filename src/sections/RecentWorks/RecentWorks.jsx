@@ -8,7 +8,7 @@ import recentWork3 from '@/assets/recentWork3.png'
 function RecentWorks() {
     const tabs = ["All", "UI", "UX", "Web Design"]
     return (
-        <div
+        <section
             className={`px-12 md:px-29 py-64 bg-primary relative z-2000`}
             style={{ backgroundImage: `url(${recentWorks})` }}
         >
@@ -40,7 +40,7 @@ function RecentWorks() {
                 </TabsContent>
                 <TabsContent value="UX">Change your password here.</TabsContent>
             </Tabs>
-        </div>
+        </section>
     )
 }
 

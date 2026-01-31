@@ -9,7 +9,7 @@ import ButtonComp from '@/component/Buttons/ButtonComp'
 
 function NewProject() {
     return (
-        <div className='relative px-12 md:px-29 py-64 flex max-lg:flex-col items-center gap-12 bg-primary'>
+        <section className='relative px-12 md:px-29 py-64 flex max-lg:flex-col items-center gap-12 bg-primary'>
             <div className="w-full lg:w-1/2">
                 <h3 className=''>
                     Got a project in
@@ -48,7 +48,7 @@ function NewProject() {
                     <img src={mail} className='absolute max-lg:bottom-20 max-lg:right-20 lg:bottom-[20%] lg:left-[85%]' alt="keyboad" />
                 </form>
             </div>
-        </div>
+        </section>
     )
 }
 
